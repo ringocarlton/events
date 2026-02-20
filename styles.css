@@ -1,0 +1,17 @@
+body { font-family: Arial; margin:0; }
+h1 { text-align:center; padding:12px; background:#222; color:white; }
+
+#layout { display:flex; flex-wrap:wrap; }
+#events { width:40%; padding:12px; }
+#map { width:60%; height:600px; }
+
+.event {
+  border:1px solid #ccc;
+  padding:10px;
+  margin-bottom:10px;
+  cursor:pointer;
+}
+
+@media(max-width:800px){
+  #events,#map { width:100%; }
+}
